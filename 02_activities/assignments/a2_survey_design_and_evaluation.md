@@ -40,38 +40,82 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `#`1
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+The purpose is to understand why entry and lower-level employees are leaving the company at a high rate. It will collect informations including satifcation on compensation, workplace culture, carrer development etc so that company can make changes to improve employee satisfaction.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+1. The target population would be all current entry and lower-level employees and those who left the company within the past 6 months. 
+2. The sampling frame will include people who are accessible with an valid email. 
+3. The sampling units are the randomly selected people for completing the survey employees 
+4. Observational units are individual surveries.  
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
-```
+1. How long have you been in this company?
+A. less 3 months B. 3-6 months C. 6-12 months D. 1-2 years E. 2-3 years F. over 3 years
+2. How satisfied are you with your current or most recent role at the company?
+A. Very satisfied
+B. Somewhat satisfied
+C. Neutral
+D. Somewhat dissatisfied
+E. Very dissatisfied
+3. How manageable is or was your workload?
+A. Very manageable
+B. Somewhat manageable
+C. Neutral
+D. Somewhat unmanageable
+E. Very unmanageable
+4. How supported do or did you feel by your direct manager?
+A. Very supported
+B. Somewhat supported
+C. Neutral
+D. Somewhat unsupported
+E. Very unsupported
+5.How fair do you think your compensation and benefits are or were compared with your responsibilities?
+A. Very fair
+B. Somewhat fair
+C. Neutral
+D. Somewhat unfair
+E. Very unfair
+
 
 ## Part B - Survey Evaluation:
 
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type
+The sampling design was stratified probability sampling, with stratification at the province/CMA level. It also used a two-stage sampling: first groups of telephone numbers were sampled, and then one eligible person was randomly selected within each household.
+2. Sample size
+The field sample was approximately 50,000 units, and about 40,000 invitation letters were sent. About 24,000 completed questionnaires were expectd.
+3. Target population
+People aged 15 years and older living in Canada’s ten provinces. The survey excluded residents of Yukon, Northwest Territories, and Nunavut, as well as full-time residents of institutions.
+4. Sampling frame
+The sampling frame combined landline and cellular telephone numbers from the Census and administrative sources with Statistics Canada’s dwelling frame.
+5. Survey mode(s) 
+Data were collected directly from respondents through either Electronic questionnaire or CATI.Proxy responses were not allowed, and respondents could answer in English or French.
+6. Timeline
+The collection period was September 4, 2018 to December 28, 2018. The data were released on January 26, 2021.
+7. Response rate
+The overall response rate was 41.9%.
+8. Weights
+The person-level weight was WGHT_PER. Statistics Canada also created bootstrap weights for design-based variance estimation. Weights were adjusted for rejective sampling, non-response, and population representation by age-sex groups and province.
+9. Data processing
+Statistics Canada used generalized processing steps and automatic and manual edits. CATI included valid-code ranges and built-in edits during interviews.
+10. Cleaning, imputation, etc
+Missing or partial responses were mostly imputed using donor records selected through a score function. If donor imputation could not be used, mean imputation among a donor pool was used.
+11. Sources of error
+Sampling error occurs because estimates are based on a sample rather than a full census. Non-sampling error can include coverage error, non-response error, response error, and processing error.
+12. Limitations, known biases, etc
+One limitation is coverage error: households without telephones, or with telephone services not covered by the frame, were excluded. Another limitation is non-response bias, which Statistics Canada tried to reduce through weighting adjustments and by using administrative information such as income and household composition to model non-response.
+13. Link to documentation and any additional sources used
+Statistics Canada’s survey-program page for GSS GVP 2018; the Public Use Microdata File documentation page; and a Statistics Canada article based on the 2018 GSS GVP
 ```
 
 ## Rubric
